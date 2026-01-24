@@ -21,3 +21,12 @@ core OOP metrics and concepts manually.
 - Dependency Graph (import-based, AST parsed)
 - Fragile Base Class problem
 - Composition over Inheritance
+
+## Day 3
+[Day 3 Notes](src/day3/notes.md)
+- Cyclomatic Complexity (CC)
+- Control Flow Graphs (CFG)
+- Basis Path Testing
+- Impossible Paths (Path Sensitization)
+- Cognitive Complexity vs Cyclomatic Complexity
+- Control-flow readability and testability analysis
