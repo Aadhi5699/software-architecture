@@ -30,3 +30,18 @@ core OOP metrics and concepts manually.
 - Impossible Paths (Path Sensitization)
 - Cognitive Complexity vs Cyclomatic Complexity
 - Control-flow readability and testability analysis
+
+## Day 4
+[Day 4 Notes](src/day4/notes.md)
+- Invariance, Covariance, and Contravariance
+- Array covariance and mutability pitfalls
+- Structural typing and domain safety
+- Type-safe API design using readonly boundaries
+
+## Day 5
+[Day 5 Notes](src/day5/notes.md)
+- Halstead Metrics (token-based complexity)
+- Maintainability Index (MI)
+- Impact of verbosity, LOC, and control flow on maintainability
+- Unification of architectural, control-flow, and design metrics
+
