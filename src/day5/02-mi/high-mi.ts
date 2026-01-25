@@ -1,3 +1,10 @@
+/*
+Why this has high MI:
+- Flat structure (no nesting)
+- Fewer tokens
+- Easy to read and understand
+*/
+
 type Order = {
     items?: string[];
 };

@@ -45,3 +45,12 @@ core OOP metrics and concepts manually.
 - Impact of verbosity, LOC, and control flow on maintainability
 - Unification of architectural, control-flow, and design metrics
 
+
+## Resources
+
+- [Coupling Metrics: Afferent and Efferent Coupling](https://www.entrofi.net/coupling-metrics-afferent-and-efferent-coupling/)
+- [TypeScript Handbook: Type Compatibility](https://www.typescriptlang.org/docs/handbook/type-compatibility.html)
+- [Clean Code: Cognitive Complexity (SonarQube)](https://medium.com/@himanshuganglani/clean-code-cognitive-complexity-by-sonarqube-659d49a6837d)
+- [Halstead Metrics: Software Engineering Guide](https://www.geeksforgeeks.org/software-engineering/software-engineering-halsteads-software-metrics/)
+- [Maintainability Index Explained](https://www.sourcery.ai/blog/maintainability-index)
+- [Understanding Variance in TypeScript: Covariant, Contravariant, Invariant, Bivariant](https://dev.to/nyaomaru/understanding-variance-in-typescript-flow-covariant-contravariant-invariant-bivariant-4fbi)

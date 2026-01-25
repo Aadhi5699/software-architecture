@@ -1,3 +1,10 @@
+/*
+Why this has low MI:
+- Deeply nested conditions
+- Multiple null/undefined checks
+- Verbose logic (Halstead)
+*/
+
 type Order = {
     items?: string[];
 };
